@@ -52328,7 +52328,7 @@ __pycache__/
 *$py.class
 *.so
 .Python
-env/
+nv/
 build/
 develop-eggs/
 dist/
